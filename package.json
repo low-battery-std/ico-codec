@@ -1,0 +1,41 @@
+{
+  "name": "ico-codec",
+  "version": "1.0.0",
+  "description": "Zero-dependency ICO encoder. Combine PNG images into a valid .ico file. Works in browser and Node.js.",
+  "homepage": "https://leanimg.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/<OTHER_USER>/ico-codec"
+  },
+  "license": "MIT",
+  "keywords": [
+    "ico",
+    "favicon",
+    "icon",
+    "encoder",
+    "codec",
+    "png-to-ico",
+    "favicon-generator"
+  ],
+  "type": "module",
+  "main": "dist/index.cjs",
+  "module": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsup src/index.ts --format esm,cjs --dts"
+  },
+  "devDependencies": {
+    "tsup": "^8.0.0",
+    "typescript": "^5.0.0"
+  }
+}
